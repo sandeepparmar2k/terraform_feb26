@@ -1,0 +1,5 @@
+resource-tst.tf
+terraform.tfstate*
+.terraform/
+*.tfvars    
+.terraform.lock.hcl
